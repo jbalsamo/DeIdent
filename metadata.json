@@ -1,0 +1,5 @@
+{
+  "name": "Patient Note De-Identifier",
+  "description": "A tool to de-identify patient notes by removing personal and medical data using AI. Paste your notes or use sample data to see how it works.",
+  "requestFramePermissions": []
+}
